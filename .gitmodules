@@ -1,0 +1,4 @@
+[submodule "android-submodule"]
+	path = android-submodule
+	url = git@github.com:fANLO77/Visual-Programing.git
+	branch = master
