@@ -1,0 +1,3 @@
+/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles/tracker_app.dir
+/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles/rebuild_cache.dir
