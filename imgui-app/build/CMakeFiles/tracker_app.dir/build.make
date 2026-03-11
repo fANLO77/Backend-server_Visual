@@ -181,6 +181,34 @@ CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s: 
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends/imgui_impl_opengl3.cpp -o CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s
 
+CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: CMakeFiles/tracker_app.dir/flags.make
+CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: ../third_party/implot/implot.cpp
+CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot.cpp
+
+CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot.cpp > CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.i
+
+CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot.cpp -o CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.s
+
+CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/tracker_app.dir/flags.make
+CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: ../third_party/implot/implot_items.cpp
+CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot_items.cpp
+
+CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot_items.cpp > CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.i
+
+CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot_items.cpp -o CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.s
+
 # Object files for target tracker_app
 tracker_app_OBJECTS = \
 "CMakeFiles/tracker_app.dir/src/main.cpp.o" \
@@ -190,7 +218,9 @@ tracker_app_OBJECTS = \
 "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o" \
 "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o" \
 "CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o" \
-"CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
+"CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o" \
+"CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o" \
+"CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o"
 
 # External object files for target tracker_app
 tracker_app_EXTERNAL_OBJECTS =
@@ -203,10 +233,12 @@ tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o
+tracker_app: CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o
+tracker_app: CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/build.make
 tracker_app: /usr/lib/x86_64-linux-gnu/libGL.so
 tracker_app: CMakeFiles/tracker_app.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable tracker_app"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable tracker_app"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/tracker_app.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

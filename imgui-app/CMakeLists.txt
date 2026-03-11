@@ -15,12 +15,14 @@ find_package(nlohmann_json REQUIRED)
 
 
 set(IMGUI_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/imgui)
+set(IMPLOT_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/implot)
 set(IMGUI_BACKENDS_DIR ${IMGUI_DIR}/backends)
 
 include_directories(
     ${ZMQ_INCLUDE_DIRS}
     ${GLFW_INCLUDE_DIRS}
     ${IMGUI_DIR}
+    ${IMPLOT_DIR}
     ${IMGUI_BACKENDS_DIR}
 )
 
@@ -33,6 +35,8 @@ set(SOURCES
     ${IMGUI_DIR}/imgui_demo.cpp
     ${IMGUI_BACKENDS_DIR}/imgui_impl_glfw.cpp
     ${IMGUI_BACKENDS_DIR}/imgui_impl_opengl3.cpp
+    ${IMPLOT_DIR}/implot.cpp
+    ${IMPLOT_DIR}/implot_items.cpp
 )
 
 

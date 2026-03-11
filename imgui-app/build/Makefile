@@ -321,6 +321,54 @@ third_party/imgui/imgui_widgets.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.s
 .PHONY : third_party/imgui/imgui_widgets.cpp.s
 
+third_party/implot/implot.o: third_party/implot/implot.cpp.o
+.PHONY : third_party/implot/implot.o
+
+# target to build an object file
+third_party/implot/implot.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o
+.PHONY : third_party/implot/implot.cpp.o
+
+third_party/implot/implot.i: third_party/implot/implot.cpp.i
+.PHONY : third_party/implot/implot.i
+
+# target to preprocess a source file
+third_party/implot/implot.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.i
+.PHONY : third_party/implot/implot.cpp.i
+
+third_party/implot/implot.s: third_party/implot/implot.cpp.s
+.PHONY : third_party/implot/implot.s
+
+# target to generate assembly for a file
+third_party/implot/implot.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.s
+.PHONY : third_party/implot/implot.cpp.s
+
+third_party/implot/implot_items.o: third_party/implot/implot_items.cpp.o
+.PHONY : third_party/implot/implot_items.o
+
+# target to build an object file
+third_party/implot/implot_items.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o
+.PHONY : third_party/implot/implot_items.cpp.o
+
+third_party/implot/implot_items.i: third_party/implot/implot_items.cpp.i
+.PHONY : third_party/implot/implot_items.i
+
+# target to preprocess a source file
+third_party/implot/implot_items.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.i
+.PHONY : third_party/implot/implot_items.cpp.i
+
+third_party/implot/implot_items.s: third_party/implot/implot_items.cpp.s
+.PHONY : third_party/implot/implot_items.s
+
+# target to generate assembly for a file
+third_party/implot/implot_items.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.s
+.PHONY : third_party/implot/implot_items.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -354,6 +402,12 @@ help:
 	@echo "... third_party/imgui/imgui_widgets.o"
 	@echo "... third_party/imgui/imgui_widgets.i"
 	@echo "... third_party/imgui/imgui_widgets.s"
+	@echo "... third_party/implot/implot.o"
+	@echo "... third_party/implot/implot.i"
+	@echo "... third_party/implot/implot.s"
+	@echo "... third_party/implot/implot_items.o"
+	@echo "... third_party/implot/implot_items.i"
+	@echo "... third_party/implot/implot_items.s"
 .PHONY : help
 
 

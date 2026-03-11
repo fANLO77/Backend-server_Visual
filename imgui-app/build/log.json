@@ -1,125 +1,6789 @@
-{"alt":0.0,"lat":52.32302,"lon":14.01854,"time":"04:16:29"}
-{"alt":0.0,"lat":52.3230205,"lon":14.0185499,"time":"04:16:33"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185483,"time":"04:16:38"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185477,"time":"04:16:43"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185469,"time":"04:16:49"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:16:55"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:17:00"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185466,"time":"04:17:06"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:17:11"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:17:16"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185474,"time":"04:17:21"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:26"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:31"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:36"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:42"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:46"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:52"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:17:57"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:18:03"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:18:08"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:18:13"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:18:19"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:18:24"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:18:29"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185474,"time":"04:18:34"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:18:39"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:18:44"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:18:49"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:18:55"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:19:00"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:19:05"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:10"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:15"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:20"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:25"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:30"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:35"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:40"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:45"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:50"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:19:55"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:00"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:05"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:20:11"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:20:16"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:20:21"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185474,"time":"04:20:26"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:31"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:36"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:41"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:46"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:51"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:20:56"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:21:02"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185467,"time":"04:21:08"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185466,"time":"04:21:14"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185466,"time":"04:21:20"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185472,"time":"04:21:25"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:21:30"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:21:35"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:21:40"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:21:45"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:21:50"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:21:55"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:22:01"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:22:06"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:22:11"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:16"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:21"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:26"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:22:32"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:22:37"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:22:42"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:47"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:52"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:22:57"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:23:02"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:23:07"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:23:13"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:23:18"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:23:23"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:23:29"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:23:34"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185467,"time":"04:23:40"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:23:45"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:23:50"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:23:55"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:24:01"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:24:06"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:24:11"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:16"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:21"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:24:27"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:24:32"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:24:37"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:42"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:47"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:52"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:24:57"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:02"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:07"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:25:13"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:25:18"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:25:23"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:28"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:33"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:38"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:25:43"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:25:49"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:25:54"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:25:59"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:26:04"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:26:09"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:26:14"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:26:19"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:26:24"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:26:30"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:26:35"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185467,"time":"04:26:41"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185473,"time":"04:26:46"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185474,"time":"04:26:51"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185474,"time":"04:26:56"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:27:01"}
-{"alt":0.0,"lat":52.3230204,"lon":14.0185475,"time":"04:27:06"}
-{"alt":0.0,"lat":52.3230203,"lon":14.0185468,"time":"04:27:12"}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166386061,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:13:06",
+  "totalRxBytes": 5836049,
+  "totalTxBytes": 1219044
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166416082,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:13:36",
+  "totalRxBytes": 5836607,
+  "totalTxBytes": 1220004
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166446101,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:14:06",
+  "totalRxBytes": 5837109,
+  "totalTxBytes": 1220964
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166476119,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:14:36",
+  "totalRxBytes": 5837611,
+  "totalTxBytes": 1221924
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166506140,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:15:06",
+  "totalRxBytes": 5838153,
+  "totalTxBytes": 1222924
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166536158,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:15:36",
+  "totalRxBytes": 5838615,
+  "totalTxBytes": 1223884
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166566184,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:16:06",
+  "totalRxBytes": 5845610,
+  "totalTxBytes": 1236758
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166596222,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:16:36",
+  "totalRxBytes": 5846152,
+  "totalTxBytes": 1237758
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166626254,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:17:06",
+  "totalRxBytes": 5846654,
+  "totalTxBytes": 1238718
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166657262,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:17:37",
+  "totalRxBytes": 5847236,
+  "totalTxBytes": 1239718
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166687283,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:18:07",
+  "totalRxBytes": 5847738,
+  "totalTxBytes": 1240678
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166717299,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 15998,
+  "readableTime": "2026-03-10 18:18:37",
+  "totalRxBytes": 5848200,
+  "totalTxBytes": 1241638
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166747317,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:19:07",
+  "totalRxBytes": 5855065,
+  "totalTxBytes": 1256030
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166847379,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:20:47",
+  "totalRxBytes": 5855795,
+  "totalTxBytes": 1257428
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166877400,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:21:17",
+  "totalRxBytes": 5856257,
+  "totalTxBytes": 1258388
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166907416,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:21:47",
+  "totalRxBytes": 5863030,
+  "totalTxBytes": 1272441
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773166938446,
+  "latitude": 52.3230202,
+  "longitude": 14.0185436,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:22:18",
+  "totalRxBytes": 5863628,
+  "totalTxBytes": 1273401
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167024496,
+  "latitude": 52.32302,
+  "longitude": 14.01854,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:23:44",
+  "totalRxBytes": 5864210,
+  "totalTxBytes": 1274402
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167024496,
+  "latitude": 52.32302,
+  "longitude": 14.01854,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:23:44",
+  "totalRxBytes": 5864712,
+  "totalTxBytes": 1275359
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167034503,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:23:54",
+  "totalRxBytes": 5865254,
+  "totalTxBytes": 1276316
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167034503,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:23:54",
+  "totalRxBytes": 5865756,
+  "totalTxBytes": 1277276
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167044510,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:04",
+  "totalRxBytes": 5866218,
+  "totalTxBytes": 1278236
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167044510,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:04",
+  "totalRxBytes": 5866720,
+  "totalTxBytes": 1279196
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167054513,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:14",
+  "totalRxBytes": 5867182,
+  "totalTxBytes": 1280156
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167054513,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:14",
+  "totalRxBytes": 5867684,
+  "totalTxBytes": 1281116
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167064519,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:24",
+  "totalRxBytes": 5868106,
+  "totalTxBytes": 1282036
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167064519,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:24",
+  "totalRxBytes": 5868568,
+  "totalTxBytes": 1282996
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167074525,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:34",
+  "totalRxBytes": 5869070,
+  "totalTxBytes": 1283956
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167074525,
+  "latitude": 52.3230202,
+  "longitude": 14.018544,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:34",
+  "totalRxBytes": 5869572,
+  "totalTxBytes": 1284916
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167084534,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:44",
+  "totalRxBytes": 5870194,
+  "totalTxBytes": 1285956
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167084534,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:44",
+  "totalRxBytes": 5870776,
+  "totalTxBytes": 1286993
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167094539,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:54",
+  "totalRxBytes": 5877669,
+  "totalTxBytes": 1300254
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167094539,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:24:54",
+  "totalRxBytes": 5878131,
+  "totalTxBytes": 1301211
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167104546,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:04",
+  "totalRxBytes": 5878593,
+  "totalTxBytes": 1302168
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167104546,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:04",
+  "totalRxBytes": 5879055,
+  "totalTxBytes": 1303125
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167114551,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:14",
+  "totalRxBytes": 5879557,
+  "totalTxBytes": 1304082
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167114551,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:14",
+  "totalRxBytes": 5880139,
+  "totalTxBytes": 1305119
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167124558,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:24",
+  "totalRxBytes": 5880681,
+  "totalTxBytes": 1306116
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167124558,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:24",
+  "totalRxBytes": 5881223,
+  "totalTxBytes": 1307113
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167134564,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:34",
+  "totalRxBytes": 5881845,
+  "totalTxBytes": 1308150
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167134564,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:34",
+  "totalRxBytes": 5882347,
+  "totalTxBytes": 1309107
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167144572,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:44",
+  "totalRxBytes": 5882969,
+  "totalTxBytes": 1310144
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167144572,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:44",
+  "totalRxBytes": 5883431,
+  "totalTxBytes": 1311101
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167154579,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:54",
+  "totalRxBytes": 5883893,
+  "totalTxBytes": 1312058
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167154579,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:25:54",
+  "totalRxBytes": 5884355,
+  "totalTxBytes": 1313015
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167164588,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:04",
+  "totalRxBytes": 5884857,
+  "totalTxBytes": 1313972
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167164588,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:04",
+  "totalRxBytes": 5885359,
+  "totalTxBytes": 1314929
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167174593,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:14",
+  "totalRxBytes": 5885861,
+  "totalTxBytes": 1315886
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167174593,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:14",
+  "totalRxBytes": 5886323,
+  "totalTxBytes": 1316843
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167184602,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:24",
+  "totalRxBytes": 5886785,
+  "totalTxBytes": 1317800
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167184602,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:24",
+  "totalRxBytes": 5887287,
+  "totalTxBytes": 1318757
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167194608,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:34",
+  "totalRxBytes": 5887829,
+  "totalTxBytes": 1319754
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167194608,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:34",
+  "totalRxBytes": 5888331,
+  "totalTxBytes": 1320711
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167204617,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:44",
+  "totalRxBytes": 5888793,
+  "totalTxBytes": 1321668
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167204617,
+  "latitude": 55.018845,
+  "longitude": 82.9514,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:44",
+  "totalRxBytes": 5889255,
+  "totalTxBytes": 1322585
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167214621,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:54",
+  "totalRxBytes": 5889757,
+  "totalTxBytes": 1323542
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167214621,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:26:54",
+  "totalRxBytes": 5890259,
+  "totalTxBytes": 1324503
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167224626,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:04",
+  "totalRxBytes": 5890761,
+  "totalTxBytes": 1325464
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167224626,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:04",
+  "totalRxBytes": 5891223,
+  "totalTxBytes": 1326425
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167234635,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:14",
+  "totalRxBytes": 5891725,
+  "totalTxBytes": 1327386
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167234635,
+  "latitude": 55.0157567,
+  "longitude": 82.9531283,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:14",
+  "totalRxBytes": 5892267,
+  "totalTxBytes": 1328387
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167244641,
+  "latitude": 55.0183783,
+  "longitude": 82.9364983,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:24",
+  "totalRxBytes": 5892769,
+  "totalTxBytes": 1329348
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167244641,
+  "latitude": 55.0183783,
+  "longitude": 82.9364983,
+  "mobileRxBytes": 16094,
+  "readableTime": "2026-03-10 18:27:24",
+  "totalRxBytes": 5893271,
+  "totalTxBytes": 1330309
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167254645,
+  "latitude": 55.0183783,
+  "longitude": 82.9364983,
+  "mobileRxBytes": 16190,
+  "readableTime": "2026-03-10 18:27:34",
+  "totalRxBytes": 5893869,
+  "totalTxBytes": 1331270
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167254645,
+  "latitude": 55.0183783,
+  "longitude": 82.9364983,
+  "mobileRxBytes": 16190,
+  "readableTime": "2026-03-10 18:27:34",
+  "totalRxBytes": 5894371,
+  "totalTxBytes": 1332231
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167264651,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 16190,
+  "readableTime": "2026-03-10 18:27:44",
+  "totalRxBytes": 5894833,
+  "totalTxBytes": 1333192
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167264651,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 16190,
+  "readableTime": "2026-03-10 18:27:44",
+  "totalRxBytes": 5895335,
+  "totalTxBytes": 1334155
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773167274657,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 16190,
+  "readableTime": "2026-03-10 18:27:54",
+  "totalRxBytes": 5902401,
+  "totalTxBytes": 1347502
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773198521299,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942129,
+  "readableTime": "2026-03-11 03:08:41",
+  "totalRxBytes": 78911954,
+  "totalTxBytes": 1269089
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773198551316,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942129,
+  "readableTime": "2026-03-11 03:09:11",
+  "totalRxBytes": 78912718,
+  "totalTxBytes": 1270492
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199463282,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:24:23",
+  "totalRxBytes": 78966364,
+  "totalTxBytes": 1328624
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199517419,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:17",
+  "totalRxBytes": 78986393,
+  "totalTxBytes": 1344124
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199517419,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:17",
+  "totalRxBytes": 78986895,
+  "totalTxBytes": 1345089
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199527429,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:27",
+  "totalRxBytes": 78987357,
+  "totalTxBytes": 1346054
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199527429,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:27",
+  "totalRxBytes": 78987859,
+  "totalTxBytes": 1347019
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199537435,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:37",
+  "totalRxBytes": 78988361,
+  "totalTxBytes": 1347984
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199537435,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:37",
+  "totalRxBytes": 78988863,
+  "totalTxBytes": 1348949
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199547439,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:47",
+  "totalRxBytes": 78989445,
+  "totalTxBytes": 1349994
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199547439,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:47",
+  "totalRxBytes": 78989987,
+  "totalTxBytes": 1350999
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199557446,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:57",
+  "totalRxBytes": 78990489,
+  "totalTxBytes": 1351964
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199557446,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:25:57",
+  "totalRxBytes": 78990991,
+  "totalTxBytes": 1352929
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199567452,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:07",
+  "totalRxBytes": 78991533,
+  "totalTxBytes": 1353934
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199567452,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:07",
+  "totalRxBytes": 78992075,
+  "totalTxBytes": 1354967
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199577457,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:17",
+  "totalRxBytes": 78992617,
+  "totalTxBytes": 1355972
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199577457,
+  "latitude": 38.2865583,
+  "longitude": -120.5564217,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:17",
+  "totalRxBytes": 78993119,
+  "totalTxBytes": 1356937
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199587466,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:27",
+  "totalRxBytes": 78993621,
+  "totalTxBytes": 1357902
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199587466,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:27",
+  "totalRxBytes": 78994123,
+  "totalTxBytes": 1358865
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199597472,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:37",
+  "totalRxBytes": 78994625,
+  "totalTxBytes": 1359828
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199597472,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:37",
+  "totalRxBytes": 78995433,
+  "totalTxBytes": 1361175
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199618482,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:58",
+  "totalRxBytes": 78996055,
+  "totalTxBytes": 1362518
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199618482,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:26:58",
+  "totalRxBytes": 78996557,
+  "totalTxBytes": 1363861
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199628485,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:08",
+  "totalRxBytes": 78997131,
+  "totalTxBytes": 1365136
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199628485,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:08",
+  "totalRxBytes": 78997633,
+  "totalTxBytes": 1366179
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199638492,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:18",
+  "totalRxBytes": 79005344,
+  "totalTxBytes": 1382323
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199638492,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:18",
+  "totalRxBytes": 79009902,
+  "totalTxBytes": 1386705
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199648547,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:28",
+  "totalRxBytes": 79010516,
+  "totalTxBytes": 1387780
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199648547,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:28",
+  "totalRxBytes": 79011018,
+  "totalTxBytes": 1388743
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199658558,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:38",
+  "totalRxBytes": 79011640,
+  "totalTxBytes": 1389786
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199658558,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:38",
+  "totalRxBytes": 79012222,
+  "totalTxBytes": 1390829
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199668565,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:48",
+  "totalRxBytes": 79012724,
+  "totalTxBytes": 1391792
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199668565,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:48",
+  "totalRxBytes": 79013226,
+  "totalTxBytes": 1392755
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199678574,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:58",
+  "totalRxBytes": 79013768,
+  "totalTxBytes": 1393718
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199678574,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:27:58",
+  "totalRxBytes": 79014270,
+  "totalTxBytes": 1394681
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199688583,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:08",
+  "totalRxBytes": 79014772,
+  "totalTxBytes": 1395644
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199688583,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:08",
+  "totalRxBytes": 79015234,
+  "totalTxBytes": 1396607
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199699587,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:19",
+  "totalRxBytes": 79015816,
+  "totalTxBytes": 1397610
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199699587,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:19",
+  "totalRxBytes": 79016398,
+  "totalTxBytes": 1398653
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199709589,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:29",
+  "totalRxBytes": 79016980,
+  "totalTxBytes": 1399656
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199709589,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942516,
+  "readableTime": "2026-03-11 03:28:29",
+  "totalRxBytes": 79017522,
+  "totalTxBytes": 1400659
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199719599,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:39",
+  "totalRxBytes": 79018200,
+  "totalTxBytes": 1401662
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199719599,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:39",
+  "totalRxBytes": 79018702,
+  "totalTxBytes": 1402625
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199729611,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:49",
+  "totalRxBytes": 79019204,
+  "totalTxBytes": 1403588
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199729611,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:49",
+  "totalRxBytes": 79019706,
+  "totalTxBytes": 1404551
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199739619,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:59",
+  "totalRxBytes": 79020208,
+  "totalTxBytes": 1405514
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199739619,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:28:59",
+  "totalRxBytes": 79020670,
+  "totalTxBytes": 1406477
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199749627,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:09",
+  "totalRxBytes": 79021212,
+  "totalTxBytes": 1407480
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199749627,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:09",
+  "totalRxBytes": 79021714,
+  "totalTxBytes": 1408443
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199759649,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:19",
+  "totalRxBytes": 79022176,
+  "totalTxBytes": 1409406
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199759649,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:19",
+  "totalRxBytes": 79022678,
+  "totalTxBytes": 1410369
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199759649,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:19",
+  "totalRxBytes": 79023140,
+  "totalTxBytes": 1411332
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199770638,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:30",
+  "totalRxBytes": 79023778,
+  "totalTxBytes": 1412335
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199770638,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:30",
+  "totalRxBytes": 79024280,
+  "totalTxBytes": 1413298
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199780643,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:40",
+  "totalRxBytes": 79024782,
+  "totalTxBytes": 1414261
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199780643,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:40",
+  "totalRxBytes": 79025324,
+  "totalTxBytes": 1415264
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199790651,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:50",
+  "totalRxBytes": 79025826,
+  "totalTxBytes": 1416227
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199790651,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:29:50",
+  "totalRxBytes": 79026328,
+  "totalTxBytes": 1417190
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199800661,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:00",
+  "totalRxBytes": 79026830,
+  "totalTxBytes": 1418153
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199800661,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:00",
+  "totalRxBytes": 79027412,
+  "totalTxBytes": 1419156
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199810676,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:10",
+  "totalRxBytes": 79027914,
+  "totalTxBytes": 1420119
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199810676,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:10",
+  "totalRxBytes": 79028496,
+  "totalTxBytes": 1421122
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199821675,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:21",
+  "totalRxBytes": 79035230,
+  "totalTxBytes": 1435637
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199821675,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:21",
+  "totalRxBytes": 79035732,
+  "totalTxBytes": 1436600
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199831683,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:31",
+  "totalRxBytes": 79036274,
+  "totalTxBytes": 1437603
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199831683,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:31",
+  "totalRxBytes": 79036776,
+  "totalTxBytes": 1438566
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199841689,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:41",
+  "totalRxBytes": 79037278,
+  "totalTxBytes": 1439529
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199841689,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:41",
+  "totalRxBytes": 79037780,
+  "totalTxBytes": 1440492
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199851696,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:51",
+  "totalRxBytes": 79038242,
+  "totalTxBytes": 1441415
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199851696,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:30:51",
+  "totalRxBytes": 79038864,
+  "totalTxBytes": 1442458
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199861702,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:01",
+  "totalRxBytes": 79039366,
+  "totalTxBytes": 1443421
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199861702,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:01",
+  "totalRxBytes": 79039868,
+  "totalTxBytes": 1444384
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199871706,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:11",
+  "totalRxBytes": 79040370,
+  "totalTxBytes": 1445347
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199871706,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:11",
+  "totalRxBytes": 79040872,
+  "totalTxBytes": 1446310
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199881712,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:21",
+  "totalRxBytes": 79041374,
+  "totalTxBytes": 1447273
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199881712,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:21",
+  "totalRxBytes": 79041876,
+  "totalTxBytes": 1448236
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199891718,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:31",
+  "totalRxBytes": 79042458,
+  "totalTxBytes": 1449239
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199891718,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:31",
+  "totalRxBytes": 79043000,
+  "totalTxBytes": 1450242
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199901725,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:41",
+  "totalRxBytes": 79043622,
+  "totalTxBytes": 1451285
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199901725,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:41",
+  "totalRxBytes": 79044204,
+  "totalTxBytes": 1452352
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199911736,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:51",
+  "totalRxBytes": 79044706,
+  "totalTxBytes": 1453315
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199911736,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:31:51",
+  "totalRxBytes": 79045208,
+  "totalTxBytes": 1454278
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199921740,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:01",
+  "totalRxBytes": 79045710,
+  "totalTxBytes": 1455241
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199921740,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:01",
+  "totalRxBytes": 79046292,
+  "totalTxBytes": 1456244
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199931751,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:11",
+  "totalRxBytes": 79046834,
+  "totalTxBytes": 1457247
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199931751,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:11",
+  "totalRxBytes": 79047336,
+  "totalTxBytes": 1458210
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199941759,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:21",
+  "totalRxBytes": 79047878,
+  "totalTxBytes": 1459213
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199941759,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:21",
+  "totalRxBytes": 79048460,
+  "totalTxBytes": 1460256
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199951766,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:31",
+  "totalRxBytes": 79048962,
+  "totalTxBytes": 1461219
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199951766,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:31",
+  "totalRxBytes": 79049424,
+  "totalTxBytes": 1462142
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199961770,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:41",
+  "totalRxBytes": 79049926,
+  "totalTxBytes": 1463105
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199961770,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:41",
+  "totalRxBytes": 79050428,
+  "totalTxBytes": 1464068
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199971779,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:51",
+  "totalRxBytes": 79050970,
+  "totalTxBytes": 1465031
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199971779,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:32:51",
+  "totalRxBytes": 79051592,
+  "totalTxBytes": 1466074
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199981793,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:01",
+  "totalRxBytes": 79052094,
+  "totalTxBytes": 1467037
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199981793,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:01",
+  "totalRxBytes": 79052636,
+  "totalTxBytes": 1468040
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199991818,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:11",
+  "totalRxBytes": 79053178,
+  "totalTxBytes": 1469043
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773199991818,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:11",
+  "totalRxBytes": 79053680,
+  "totalTxBytes": 1470006
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200002800,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:22",
+  "totalRxBytes": 79060286,
+  "totalTxBytes": 1484489
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200002800,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:22",
+  "totalRxBytes": 79060788,
+  "totalTxBytes": 1485452
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200012807,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:32",
+  "totalRxBytes": 79061290,
+  "totalTxBytes": 1486415
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200012807,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:32",
+  "totalRxBytes": 79061872,
+  "totalTxBytes": 1487418
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200022818,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:42",
+  "totalRxBytes": 79062374,
+  "totalTxBytes": 1488381
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200022818,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:42",
+  "totalRxBytes": 79062916,
+  "totalTxBytes": 1489384
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200032821,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:52",
+  "totalRxBytes": 79063418,
+  "totalTxBytes": 1490347
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200032821,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:33:52",
+  "totalRxBytes": 79063920,
+  "totalTxBytes": 1491310
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200042831,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:02",
+  "totalRxBytes": 79064422,
+  "totalTxBytes": 1492273
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200042831,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:02",
+  "totalRxBytes": 79064924,
+  "totalTxBytes": 1493236
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200052845,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:12",
+  "totalRxBytes": 79065506,
+  "totalTxBytes": 1494279
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200052845,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:12",
+  "totalRxBytes": 79066088,
+  "totalTxBytes": 1495350
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200063842,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:23",
+  "totalRxBytes": 79066590,
+  "totalTxBytes": 1496313
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200063842,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:23",
+  "totalRxBytes": 79067092,
+  "totalTxBytes": 1497276
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200073905,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:33",
+  "totalRxBytes": 79067594,
+  "totalTxBytes": 1498239
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200073905,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:33",
+  "totalRxBytes": 79074577,
+  "totalTxBytes": 1500705
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200083910,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:43",
+  "totalRxBytes": 79075079,
+  "totalTxBytes": 1501668
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200083910,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:43",
+  "totalRxBytes": 79075581,
+  "totalTxBytes": 1502631
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200093945,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:53",
+  "totalRxBytes": 79076163,
+  "totalTxBytes": 1503674
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200093945,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:34:53",
+  "totalRxBytes": 79076705,
+  "totalTxBytes": 1504677
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200104920,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:04",
+  "totalRxBytes": 79077207,
+  "totalTxBytes": 1505640
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200104920,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:04",
+  "totalRxBytes": 79077709,
+  "totalTxBytes": 1506603
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200114928,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:14",
+  "totalRxBytes": 79078211,
+  "totalTxBytes": 1507566
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200114928,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:14",
+  "totalRxBytes": 79078713,
+  "totalTxBytes": 1508529
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200124963,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:24",
+  "totalRxBytes": 79079215,
+  "totalTxBytes": 1509492
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200124963,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:24",
+  "totalRxBytes": 79079813,
+  "totalTxBytes": 1510455
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200135943,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:35",
+  "totalRxBytes": 79080315,
+  "totalTxBytes": 1511418
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200135943,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:35",
+  "totalRxBytes": 79080817,
+  "totalTxBytes": 1512381
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200145959,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:45",
+  "totalRxBytes": 79081359,
+  "totalTxBytes": 1513384
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200145959,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:45",
+  "totalRxBytes": 79081861,
+  "totalTxBytes": 1514347
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200155960,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:55",
+  "totalRxBytes": 79082363,
+  "totalTxBytes": 1515310
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200155960,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:35:55",
+  "totalRxBytes": 79082865,
+  "totalTxBytes": 1516273
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200165966,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:05",
+  "totalRxBytes": 79083367,
+  "totalTxBytes": 1517236
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200165966,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:05",
+  "totalRxBytes": 79083869,
+  "totalTxBytes": 1518199
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200175977,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:15",
+  "totalRxBytes": 79084371,
+  "totalTxBytes": 1519162
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200175977,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:15",
+  "totalRxBytes": 79084913,
+  "totalTxBytes": 1520165
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200185987,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:25",
+  "totalRxBytes": 79093177,
+  "totalTxBytes": 1536032
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200185987,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:25",
+  "totalRxBytes": 79093679,
+  "totalTxBytes": 1536995
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200196000,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:36",
+  "totalRxBytes": 79094181,
+  "totalTxBytes": 1537958
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200196000,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:36",
+  "totalRxBytes": 79094683,
+  "totalTxBytes": 1538977
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200207007,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:47",
+  "totalRxBytes": 79095185,
+  "totalTxBytes": 1539940
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200207007,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:47",
+  "totalRxBytes": 79095687,
+  "totalTxBytes": 1540903
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200217012,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:57",
+  "totalRxBytes": 79096189,
+  "totalTxBytes": 1541866
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200217012,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:36:57",
+  "totalRxBytes": 79096811,
+  "totalTxBytes": 1542909
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200227014,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:07",
+  "totalRxBytes": 79097313,
+  "totalTxBytes": 1543872
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200227014,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:07",
+  "totalRxBytes": 79097815,
+  "totalTxBytes": 1544835
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200237019,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:17",
+  "totalRxBytes": 79098317,
+  "totalTxBytes": 1545798
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200237019,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:17",
+  "totalRxBytes": 79098819,
+  "totalTxBytes": 1546761
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200247026,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:27",
+  "totalRxBytes": 79099321,
+  "totalTxBytes": 1547724
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200247026,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:27",
+  "totalRxBytes": 79099823,
+  "totalTxBytes": 1548687
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200257030,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:37",
+  "totalRxBytes": 79100325,
+  "totalTxBytes": 1549650
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200257030,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:37",
+  "totalRxBytes": 79100827,
+  "totalTxBytes": 1550613
+}
+{
+  "accuracy": 5,
+  "altitude": 0,
+  "cells": [
+    {
+      "asuLevel": 99,
+      "band": 42,
+      "cellIdentity": 47108,
+      "cqi": 2147483647,
+      "earfcn": 103,
+      "mcc": "310",
+      "mnc": "260",
+      "pci": 0,
+      "registered": true,
+      "rsrp": 2147483647,
+      "rsrq": 2147483647,
+      "rssi": 2147483647,
+      "rssnr": 2147483647,
+      "tac": 8514,
+      "timingAdvance": 2147483647,
+      "type": "lte"
+    }
+  ],
+  "currentTime": 1773200267047,
+  "latitude": 55.0133583,
+  "longitude": 82.9510367,
+  "mobileRxBytes": 942612,
+  "readableTime": "2026-03-11 03:37:47",
+  "totalRxBytes": 79101329,
+  "totalTxBytes": 1551576
+}

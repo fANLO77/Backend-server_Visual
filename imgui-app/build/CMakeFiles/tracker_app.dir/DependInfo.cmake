@@ -16,6 +16,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_draw.cpp" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o" "gcc" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o.d"
   "/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_tables.cpp" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o" "gcc" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o.d"
   "/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_widgets.cpp" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o" "gcc" "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o.d"
+  "/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot.cpp" "CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o" "gcc" "CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o.d"
+  "/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot_items.cpp" "CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o" "gcc" "CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o.d"
   )
 
 # Targets to which this target links.

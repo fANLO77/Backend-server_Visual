@@ -15,6 +15,10 @@ file(REMOVE_RECURSE
   "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o.d"
   "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o"
   "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o.d"
+  "CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o"
+  "CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o.d"
+  "CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o"
+  "CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o.d"
   "tracker_app"
   "tracker_app.pdb"
 )
