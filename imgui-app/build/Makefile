@@ -129,6 +129,78 @@ tracker_app/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/build
 .PHONY : tracker_app/fast
 
+src/common/utils.o: src/common/utils.cpp.o
+.PHONY : src/common/utils.o
+
+# target to build an object file
+src/common/utils.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/common/utils.cpp.o
+.PHONY : src/common/utils.cpp.o
+
+src/common/utils.i: src/common/utils.cpp.i
+.PHONY : src/common/utils.i
+
+# target to preprocess a source file
+src/common/utils.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/common/utils.cpp.i
+.PHONY : src/common/utils.cpp.i
+
+src/common/utils.s: src/common/utils.cpp.s
+.PHONY : src/common/utils.s
+
+# target to generate assembly for a file
+src/common/utils.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/common/utils.cpp.s
+.PHONY : src/common/utils.cpp.s
+
+src/curl_wrapper/curl_wrapper.o: src/curl_wrapper/curl_wrapper.cpp.o
+.PHONY : src/curl_wrapper/curl_wrapper.o
+
+# target to build an object file
+src/curl_wrapper/curl_wrapper.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/curl_wrapper/curl_wrapper.cpp.o
+.PHONY : src/curl_wrapper/curl_wrapper.cpp.o
+
+src/curl_wrapper/curl_wrapper.i: src/curl_wrapper/curl_wrapper.cpp.i
+.PHONY : src/curl_wrapper/curl_wrapper.i
+
+# target to preprocess a source file
+src/curl_wrapper/curl_wrapper.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/curl_wrapper/curl_wrapper.cpp.i
+.PHONY : src/curl_wrapper/curl_wrapper.cpp.i
+
+src/curl_wrapper/curl_wrapper.s: src/curl_wrapper/curl_wrapper.cpp.s
+.PHONY : src/curl_wrapper/curl_wrapper.s
+
+# target to generate assembly for a file
+src/curl_wrapper/curl_wrapper.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/curl_wrapper/curl_wrapper.cpp.s
+.PHONY : src/curl_wrapper/curl_wrapper.cpp.s
+
+src/database/database.o: src/database/database.cpp.o
+.PHONY : src/database/database.o
+
+# target to build an object file
+src/database/database.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/database/database.cpp.o
+.PHONY : src/database/database.cpp.o
+
+src/database/database.i: src/database/database.cpp.i
+.PHONY : src/database/database.i
+
+# target to preprocess a source file
+src/database/database.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/database/database.cpp.i
+.PHONY : src/database/database.cpp.i
+
+src/database/database.s: src/database/database.cpp.s
+.PHONY : src/database/database.s
+
+# target to generate assembly for a file
+src/database/database.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/database/database.cpp.s
+.PHONY : src/database/database.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -152,6 +224,102 @@ src/main.s: src/main.cpp.s
 src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
+
+src/map_tiles/map_tiles.o: src/map_tiles/map_tiles.cpp.o
+.PHONY : src/map_tiles/map_tiles.o
+
+# target to build an object file
+src/map_tiles/map_tiles.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.o
+.PHONY : src/map_tiles/map_tiles.cpp.o
+
+src/map_tiles/map_tiles.i: src/map_tiles/map_tiles.cpp.i
+.PHONY : src/map_tiles/map_tiles.i
+
+# target to preprocess a source file
+src/map_tiles/map_tiles.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.i
+.PHONY : src/map_tiles/map_tiles.cpp.i
+
+src/map_tiles/map_tiles.s: src/map_tiles/map_tiles.cpp.s
+.PHONY : src/map_tiles/map_tiles.s
+
+# target to generate assembly for a file
+src/map_tiles/map_tiles.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.s
+.PHONY : src/map_tiles/map_tiles.cpp.s
+
+src/telemetry/telemetry.o: src/telemetry/telemetry.cpp.o
+.PHONY : src/telemetry/telemetry.o
+
+# target to build an object file
+src/telemetry/telemetry.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/telemetry/telemetry.cpp.o
+.PHONY : src/telemetry/telemetry.cpp.o
+
+src/telemetry/telemetry.i: src/telemetry/telemetry.cpp.i
+.PHONY : src/telemetry/telemetry.i
+
+# target to preprocess a source file
+src/telemetry/telemetry.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/telemetry/telemetry.cpp.i
+.PHONY : src/telemetry/telemetry.cpp.i
+
+src/telemetry/telemetry.s: src/telemetry/telemetry.cpp.s
+.PHONY : src/telemetry/telemetry.s
+
+# target to generate assembly for a file
+src/telemetry/telemetry.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/telemetry/telemetry.cpp.s
+.PHONY : src/telemetry/telemetry.cpp.s
+
+src/ui/ui.o: src/ui/ui.cpp.o
+.PHONY : src/ui/ui.o
+
+# target to build an object file
+src/ui/ui.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/ui/ui.cpp.o
+.PHONY : src/ui/ui.cpp.o
+
+src/ui/ui.i: src/ui/ui.cpp.i
+.PHONY : src/ui/ui.i
+
+# target to preprocess a source file
+src/ui/ui.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/ui/ui.cpp.i
+.PHONY : src/ui/ui.cpp.i
+
+src/ui/ui.s: src/ui/ui.cpp.s
+.PHONY : src/ui/ui.s
+
+# target to generate assembly for a file
+src/ui/ui.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/ui/ui.cpp.s
+.PHONY : src/ui/ui.cpp.s
+
+src/zmq_server/zmq_server.o: src/zmq_server/zmq_server.cpp.o
+.PHONY : src/zmq_server/zmq_server.o
+
+# target to build an object file
+src/zmq_server/zmq_server.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/zmq_server/zmq_server.cpp.o
+.PHONY : src/zmq_server/zmq_server.cpp.o
+
+src/zmq_server/zmq_server.i: src/zmq_server/zmq_server.cpp.i
+.PHONY : src/zmq_server/zmq_server.i
+
+# target to preprocess a source file
+src/zmq_server/zmq_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/zmq_server/zmq_server.cpp.i
+.PHONY : src/zmq_server/zmq_server.cpp.i
+
+src/zmq_server/zmq_server.s: src/zmq_server/zmq_server.cpp.s
+.PHONY : src/zmq_server/zmq_server.s
+
+# target to generate assembly for a file
+src/zmq_server/zmq_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/zmq_server/zmq_server.cpp.s
+.PHONY : src/zmq_server/zmq_server.cpp.s
 
 third_party/imgui/backends/imgui_impl_glfw.o: third_party/imgui/backends/imgui_impl_glfw.cpp.o
 .PHONY : third_party/imgui/backends/imgui_impl_glfw.o
@@ -378,9 +546,30 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... tracker_app"
+	@echo "... src/common/utils.o"
+	@echo "... src/common/utils.i"
+	@echo "... src/common/utils.s"
+	@echo "... src/curl_wrapper/curl_wrapper.o"
+	@echo "... src/curl_wrapper/curl_wrapper.i"
+	@echo "... src/curl_wrapper/curl_wrapper.s"
+	@echo "... src/database/database.o"
+	@echo "... src/database/database.i"
+	@echo "... src/database/database.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/map_tiles/map_tiles.o"
+	@echo "... src/map_tiles/map_tiles.i"
+	@echo "... src/map_tiles/map_tiles.s"
+	@echo "... src/telemetry/telemetry.o"
+	@echo "... src/telemetry/telemetry.i"
+	@echo "... src/telemetry/telemetry.s"
+	@echo "... src/ui/ui.o"
+	@echo "... src/ui/ui.i"
+	@echo "... src/ui/ui.s"
+	@echo "... src/zmq_server/zmq_server.o"
+	@echo "... src/zmq_server/zmq_server.i"
+	@echo "... src/zmq_server/zmq_server.s"
 	@echo "... third_party/imgui/backends/imgui_impl_glfw.o"
 	@echo "... third_party/imgui/backends/imgui_impl_glfw.i"
 	@echo "... third_party/imgui/backends/imgui_impl_glfw.s"

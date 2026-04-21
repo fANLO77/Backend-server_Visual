@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DJSON_DIAGNOSTICS=0 -DJSON_USE_IMPLICIT_CONVERSIONS=1
 
-CXX_INCLUDES = -I/usr/include/mit-krb5 -I/usr/include/pgm-5.3 -I/usr/include/libxml2 -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends
+CXX_INCLUDES = -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src -I/usr/include/mit-krb5 -I/usr/include/pgm-5.3 -I/usr/include/libxml2 -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends -I/usr/include/postgresql -I/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/stb
 
-CXX_FLAGS = -std=gnu++17
+CXX_FLAGS = -Wall -Wextra -std=gnu++17
 
