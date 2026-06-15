@@ -2,11 +2,15 @@
 #include "../common/utils.h"
 #include "../curl_wrapper/curl_wrapper.h"
 #include <thread>
+#include <cmath>
+#include <set>
 #include <mutex>
 #include <queue>
 #include <filesystem>
 #include <fstream>
 #include <GL/gl.h>
+#include <stb_image.h>
+#include "../common/types.h"
 
 std::map<std::string, TileTex> tileCache;
 std::queue<TileJob> jobQueue;
@@ -19,29 +23,67 @@ int mapZoom = 15;
 std::vector<std::pair<double,double>> pathPoints;
 bool showPath = false, pathLoaded = false;
 
+int lon2tile(double lon, int zoom) {
+    return static_cast<int>(std::floor((lon + 180.0) / 360.0 * std::pow(2.0, zoom)));
+}
+
+int lat2tile(double lat, int zoom) {
+    return static_cast<int>(std::floor((1.0 - std::log(std::tan(lat * M_PI / 180.0) + 1.0 / std::cos(lat * M_PI / 180.0)) / M_PI) / 2.0 * std::pow(2.0, zoom)));
+}
+
+double tile2lon(int x, int zoom) {
+    return x / std::pow(2.0, zoom) * 360.0 - 180.0;
+}
+
+double tile2lat(int y, int zoom) {
+    double n = M_PI - 2.0 * M_PI * y / std::pow(2.0, zoom);
+    return 180.0 / M_PI * std::atan(0.5 * (std::exp(n) - std::exp(-n)));
+}
+
+// Вспомогательная функция для загрузки PNG в OpenGL текстуру
+GLuint LoadPNGAsTexture(const std::string& path) {
+    int width, height, channels;
+    unsigned char* data = stbi_load(path.c_str(), &width, &height, &channels, 4);
+    if (!data) return 0;
+    
+    GLuint texID;
+    glGenTextures(1, &texID);
+    glBindTexture(GL_TEXTURE_2D, texID);
+    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, data);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    
+    stbi_image_free(data);
+    
+    // ✅ ВАЖНО: Отвязываем текстуру, чтобы не ломать состояние ImPlot/ImGui
+    glBindTexture(GL_TEXTURE_2D, 0);
+    
+    return texID;
+}
+
 void TileWorkerFunction() {
     log_message("INFO", "Worker thread started");
     int processed = 0;
     
     while (workerRun) {
-        TileJob job;
-        bool hasJob = false;
-        
+        // === Обработка тайлов ===
+        TileJob tileJob;
+        bool hasTileJob = false;
         {
             std::lock_guard<std::mutex> lock(qMutex);
             if (!jobQueue.empty()) {
-                job = jobQueue.front();
+                tileJob = jobQueue.front();
                 jobQueue.pop();
-                hasJob = true;
+                hasTileJob = true;
             }
         }
         
-        if (!hasJob) {
+        if (!hasTileJob) {
             std::this_thread::sleep_for(std::chrono::milliseconds(20));
             continue;
         }
         
-        std::string tid = TileID(job.z, job.x, job.y);
+        std::string tid = TileID(tileJob.z, tileJob.x, tileJob.y);
         processed++;
         
         {
@@ -51,11 +93,11 @@ void TileWorkerFunction() {
         }
         
         bool success = false;
-        if (fs::exists(TilePath(job.z, job.x, job.y))) {
-            success = LoadTileFromDisk(job.z, job.x, job.y);
+        if (fs::exists(TilePath(tileJob.z, tileJob.x, tileJob.y))) {
+            success = LoadTileFromDisk(tileJob.z, tileJob.x, tileJob.y);
         }
         if (!success) {
-            success = DownloadAndSaveTile(job.z, job.x, job.y);
+            success = DownloadAndSaveTile(tileJob.z, tileJob.x, tileJob.y);
         }
         if (!success) {
             std::lock_guard<std::mutex> lock(cMutex);
@@ -65,6 +107,7 @@ void TileWorkerFunction() {
     }
     log_message("INFO", "Worker stopped. Total processed: " + std::to_string(processed));
 }
+
 
 void StartTileWorker() {
     workerRun = true;

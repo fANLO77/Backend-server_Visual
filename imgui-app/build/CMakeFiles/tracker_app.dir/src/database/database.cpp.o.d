@@ -294,4 +294,8 @@ CMakeFiles/tracker_app.dir/src/database/database.cpp.o: \
  /usr/include/c++/11/bits/std_thread.h \
  /usr/include/c++/11/bits/this_thread_sleep.h /usr/include/GL/gl.h \
  /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h \
- /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/database/../telemetry/telemetry.h
+ /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/database/../telemetry/telemetry.h \
+ /usr/include/c++/11/fstream \
+ /usr/include/x86_64-linux-gnu/c++/11/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/11/bits/c++io.h \
+ /usr/include/c++/11/bits/fstream.tcc

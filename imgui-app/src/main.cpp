@@ -2,8 +2,8 @@
 #include <thread>
 #include <GLFW/glfw3.h>
 #include <imgui.h>
+#include <chrono> 
 #include "imgui_impl_opengl3.h"
-
 #include "common/types.h"
 #include "common/utils.h"
 #include "curl_wrapper/curl_wrapper.h"
@@ -15,6 +15,7 @@
 
 std::vector<TelemetrySession*> all_sessions;
 std::mutex global_sessions_mtx;
+
 
 std::atomic<bool> db_connected_status(false);
 std::atomic<bool> db_last_check_failed(false);
@@ -52,13 +53,21 @@ int main() {
     fs::create_directories(cacheDir);
     CurlGlobalInit();
     StartTileWorker();
+    CheckDatabaseConnection();
 
     std::thread server_thread(StartZMQServer);
 
     log_message("INFO", "Entering main loop");
 
     while (!glfwWindowShouldClose(window)) {
+        static auto last_db_check = std::chrono::steady_clock::now();
+        if (std::chrono::steady_clock::now() - last_db_check >= std::chrono::seconds(30)) {
+            CheckDatabaseConnection();
+            last_db_check = std::chrono::steady_clock::now();
+        }
         glfwPollEvents();
+        glEnable(GL_BLEND);
+        glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
         RenderMainWindow(window);
 
         glClear(GL_COLOR_BUFFER_BIT);

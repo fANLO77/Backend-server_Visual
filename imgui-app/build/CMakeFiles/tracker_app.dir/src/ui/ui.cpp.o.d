@@ -299,5 +299,8 @@ CMakeFiles/tracker_app.dir/src/ui/ui.cpp.o: \
  /usr/include/postgresql/libpq-fe.h \
  /usr/include/postgresql/postgres_ext.h \
  /usr/include/postgresql/pg_config_ext.h \
+ /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/ui/../heatmap/heatmap.h \
+ /usr/include/c++/11/future /usr/include/c++/11/condition_variable \
+ /usr/include/c++/11/bits/atomic_futex.h /usr/include/c++/11/iostream \
  /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends/imgui_impl_glfw.h \
  /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends/imgui_impl_opengl3.h

@@ -5,6 +5,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/tracker_app.dir/src/curl_wrapper/curl_wrapper.cpp.o.d"
   "CMakeFiles/tracker_app.dir/src/database/database.cpp.o"
   "CMakeFiles/tracker_app.dir/src/database/database.cpp.o.d"
+  "CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o"
+  "CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o.d"
   "CMakeFiles/tracker_app.dir/src/main.cpp.o"
   "CMakeFiles/tracker_app.dir/src/main.cpp.o.d"
   "CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.o"

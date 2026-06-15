@@ -3,6 +3,7 @@
 #include "../common/types.h"
 #include "../telemetry/telemetry.h"
 #include <mutex>
+#include <fstream>
 
 extern std::atomic<bool> db_connected_status;
 extern bool db_connected_status_ui;
@@ -52,18 +53,19 @@ bool SaveTelemetryToDB(const json& j) {
 
     float lat = j.value("latitude", 0.0f);
     float lon = j.value("longitude", 0.0f);
+    float alt = j.value("altitude", 0.0f);
     std::string readable_time = j.value("readableTime", "");
     
-    // Вставка в telemetry_logs
-    std::string q_log = "INSERT INTO telemetry_logs (latitude, longitude, readable_time) "
-                        "VALUES ($1, $2, $3) RETURNING id;";
-    const char* log_params[3] = { 
+    std::string q_log = "INSERT INTO telemetry_logs (latitude, longitude, altitude, readable_time) "
+                        "VALUES ($1, $2, $3, $4) RETURNING id;";
+    const char* log_params[4] = { 
         std::to_string(lat).c_str(), 
         std::to_string(lon).c_str(), 
+        std::to_string(alt).c_str(), 
         readable_time.c_str() 
     };
     
-    PGresult* res = PQexecParams(conn, q_log.c_str(), 3, nullptr, log_params, nullptr, nullptr, 0);
+    PGresult* res = PQexecParams(conn, q_log.c_str(), 4, nullptr, log_params, nullptr, nullptr, 0);
     if (PQresultStatus(res) != PGRES_TUPLES_OK) {
         log_message("ERROR", "Failed to insert log: " + std::string(PQerrorMessage(conn)));
         PQclear(res); CloseDBConnection(conn);
@@ -73,7 +75,6 @@ bool SaveTelemetryToDB(const json& j) {
     int log_id = atoi(PQgetvalue(res, 0, 0));
     PQclear(res);
 
-    // Вставка cell_data
     if (j.contains("cells") && j["cells"].is_array()) {
         std::string q_cell = "INSERT INTO cell_data (log_id, pci, rsrp, rsrq, rssi, sinr, type, mcc, mnc) "
                              "VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9);";
@@ -100,68 +101,5 @@ bool SaveTelemetryToDB(const json& j) {
     
     CloseDBConnection(conn);
     log_message("DEBUG", "Saved log_id=" + std::to_string(log_id) + " to DB");
-    return true;
-}
-
-bool LoadTelemetryFromDB() {
-    log_message("INFO", "Loading from database");
-    
-    if (!CheckDatabaseConnection()) {
-        log_message("ERROR", "Cannot load from DB: connection failed");
-        return false;
-    }
-
-    PGconn* conn = CreateDBConnection();
-    if (PQstatus(conn) != CONNECTION_OK) {
-        log_message("ERROR", "DB connection failed: " + std::string(PQerrorMessage(conn)));
-        CloseDBConnection(conn);
-        return false;
-    }
-
-    TelemetrySession* session = new TelemetrySession();
-    session->name = "DB Import (" + get_timestamp() + ")";
-    
-    std::string query = "SELECT l.latitude, l.longitude, l.readable_time, c.pci, c.rsrp, "
-                        "EXTRACT(EPOCH FROM l.readable_time)*1000 "
-                        "FROM telemetry_logs l LEFT JOIN cell_data c ON l.id = c.log_id "
-                        "ORDER BY l.id ASC;";
-    
-    PGresult* res = PQexec(conn, query.c_str());
-    if (PQresultStatus(res) == PGRES_TUPLES_OK) {
-        int count = PQntuples(res);
-        for (int i = 0; i < count; i++) {
-            json j;
-            j["latitude"] = atof(PQgetvalue(res, i, 0));
-            j["longitude"] = atof(PQgetvalue(res, i, 1));
-            j["readableTime"] = PQgetvalue(res, i, 2);
-            j["currentTime"] = atoll(PQgetvalue(res, i, 5));
-            
-            int pci = atoi(PQgetvalue(res, i, 3));
-            if (pci != 0) {
-                j["cells"] = json::array({{{"pci", pci}, {"rsrp", atof(PQgetvalue(res, i, 4))}}});
-            }
-            ProcessPacketIntoSession(session, j);
-        }
-        log_message("INFO", "Loaded " + std::to_string(count) + " records from DB");
-    } else {
-        log_message("ERROR", "DB query failed: " + std::string(PQerrorMessage(conn)));
-    }
-    
-    {
-        std::lock_guard<std::mutex> lock(global_sessions_mtx);
-        all_sessions.push_back(session);
-    }
-    
-    PQclear(res);
-    CloseDBConnection(conn);
-    
-    {
-        std::lock_guard<std::mutex> lock(db_status_mtx);
-        db_connected_status = true;
-        db_connected_status_ui = true;
-        db_last_check_failed = false;
-    }
-    
-    log_message("INFO", "Database session loaded successfully");
     return true;
 }

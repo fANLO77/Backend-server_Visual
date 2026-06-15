@@ -181,10 +181,24 @@ CMakeFiles/tracker_app.dir/src/ui/ui.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tracker_app.dir/src/ui/ui.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/ui/ui.cpp -o CMakeFiles/tracker_app.dir/src/ui/ui.cpp.s
 
+CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o: CMakeFiles/tracker_app.dir/flags.make
+CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o: ../src/heatmap/heatmap.cpp
+CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o -MF CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o.d -o CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/heatmap/heatmap.cpp
+
+CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/heatmap/heatmap.cpp > CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.i
+
+CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/src/heatmap/heatmap.cpp -o CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.s
+
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o: ../third_party/imgui/imgui.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.i: cmake_force
@@ -198,7 +212,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o: ../third_party/imgui/imgui_draw.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_draw.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.i: cmake_force
@@ -212,7 +226,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o: ../third_party/imgui/imgui_widgets.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_widgets.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.i: cmake_force
@@ -226,7 +240,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o: ../third_party/imgui/imgui_tables.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_tables.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.i: cmake_force
@@ -240,7 +254,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/imgui_tables.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o: ../third_party/imgui/imgui_demo.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/imgui_demo.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.i: cmake_force
@@ -254,7 +268,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/imgui_demo.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: ../third_party/imgui/backends/imgui_impl_glfw.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends/imgui_impl_glfw.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.i: cmake_force
@@ -268,7 +282,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.s: cma
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: ../third_party/imgui/backends/imgui_impl_opengl3.cpp
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/imgui/backends/imgui_impl_opengl3.cpp
 
 CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.i: cmake_force
@@ -282,7 +296,7 @@ CMakeFiles/tracker_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.s: 
 CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: ../third_party/implot/implot.cpp
 CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot.cpp
 
 CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.i: cmake_force
@@ -296,7 +310,7 @@ CMakeFiles/tracker_app.dir/third_party/implot/implot.cpp.s: cmake_force
 CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/tracker_app.dir/flags.make
 CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: ../third_party/implot/implot_items.cpp
 CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o: CMakeFiles/tracker_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o -MF CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o.d -o CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.o -c /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/third_party/implot/implot_items.cpp
 
 CMakeFiles/tracker_app.dir/third_party/implot/implot_items.cpp.i: cmake_force
@@ -317,6 +331,7 @@ tracker_app_OBJECTS = \
 "CMakeFiles/tracker_app.dir/src/telemetry/telemetry.cpp.o" \
 "CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.o" \
 "CMakeFiles/tracker_app.dir/src/ui/ui.cpp.o" \
+"CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o" \
 "CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o" \
 "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o" \
 "CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o" \
@@ -338,6 +353,7 @@ tracker_app: CMakeFiles/tracker_app.dir/src/zmq_server/zmq_server.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/src/telemetry/telemetry.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/src/map_tiles/map_tiles.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/src/ui/ui.cpp.o
+tracker_app: CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/imgui.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/imgui_draw.cpp.o
 tracker_app: CMakeFiles/tracker_app.dir/third_party/imgui/imgui_widgets.cpp.o
@@ -352,7 +368,7 @@ tracker_app: /usr/lib/x86_64-linux-gnu/libGL.so
 tracker_app: /usr/lib/x86_64-linux-gnu/libpq.so
 tracker_app: /usr/lib/x86_64-linux-gnu/libcurl.so
 tracker_app: CMakeFiles/tracker_app.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable tracker_app"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking CXX executable tracker_app"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/tracker_app.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

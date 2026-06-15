@@ -27,23 +27,49 @@ struct TileJob {
 };
 
 struct PciHistory {
+    int pci_value = -1;
     std::vector<float> time_points;
     std::vector<float> rsrp_points;
     std::vector<float> rsrq_points;
     std::vector<float> sinr_points;
+    std::vector<float> rssi_points;
+    std::vector<float> altitude_points;
 };
+
+struct CellSnapshot {
+    int pci = -1, cid = -1;
+    float rsrp = -140.0f, rsrq = -20.0f, sinr = 0.0f, rssi = -110.0f;
+    int mcc = 0, mnc = 0;
+    std::string type = "unknown";
+    float accuracy = 0.0f;
+};
+
+struct LatestSnapshot {
+    float lat = 0.0f, lon = 0.0f, alt = 0.0f;
+    long long total_rx_bytes = 0, total_tx_bytes = 0;
+    std::string timestamp = "No data";
+    std::vector<CellSnapshot> cells;
+};;
 
 struct TelemetrySession {
     std::string name;
     float lat = 0.0f, lon = 0.0f;
     std::string timestamp = "No data";
     std::mutex mtx;
-    std::map<int, PciHistory> pci_data;
+    std::vector<PciHistory> pci_data;
     std::vector<float> lat_values;
     std::vector<float> lon_values;
+    std::vector<float> time_points; 
     long long start_time_ms = 0;
+    mutable std::mutex latest_mtx;
+    LatestSnapshot latest_data;
     
     void clear();  
+};
+
+struct Point {
+    double lon, lat, value;
+    Point(double l, double a, double v) : lon(l), lat(a), value(v) {}
 };
 
 extern std::vector<TelemetrySession*> all_sessions;

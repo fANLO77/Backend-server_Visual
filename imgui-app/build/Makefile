@@ -201,6 +201,30 @@ src/database/database.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/database/database.cpp.s
 .PHONY : src/database/database.cpp.s
 
+src/heatmap/heatmap.o: src/heatmap/heatmap.cpp.o
+.PHONY : src/heatmap/heatmap.o
+
+# target to build an object file
+src/heatmap/heatmap.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.o
+.PHONY : src/heatmap/heatmap.cpp.o
+
+src/heatmap/heatmap.i: src/heatmap/heatmap.cpp.i
+.PHONY : src/heatmap/heatmap.i
+
+# target to preprocess a source file
+src/heatmap/heatmap.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.i
+.PHONY : src/heatmap/heatmap.cpp.i
+
+src/heatmap/heatmap.s: src/heatmap/heatmap.cpp.s
+.PHONY : src/heatmap/heatmap.s
+
+# target to generate assembly for a file
+src/heatmap/heatmap.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/src/heatmap/heatmap.cpp.s
+.PHONY : src/heatmap/heatmap.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -555,6 +579,9 @@ help:
 	@echo "... src/database/database.o"
 	@echo "... src/database/database.i"
 	@echo "... src/database/database.s"
+	@echo "... src/heatmap/heatmap.o"
+	@echo "... src/heatmap/heatmap.i"
+	@echo "... src/heatmap/heatmap.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

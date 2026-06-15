@@ -81,12 +81,12 @@ clean: CMakeFiles/tracker_app.dir/clean
 CMakeFiles/tracker_app.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tracker_app.dir/build.make CMakeFiles/tracker_app.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Built target tracker_app"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 "Built target tracker_app"
 .PHONY : CMakeFiles/tracker_app.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/tracker_app.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles 18
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/tracker_app.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/20060/Desktop/SIBGUTI/Backend-server_Visual/imgui-app/build/CMakeFiles 0
 .PHONY : CMakeFiles/tracker_app.dir/rule

@@ -4,6 +4,7 @@
 
 using json = nlohmann::json;
 
+std::string GeneratePciName(const json& cell);
 void ProcessPacketIntoSession(TelemetrySession* session, const json& packet);
 
 bool LoadTelemetryFromFile(const std::string& filename);

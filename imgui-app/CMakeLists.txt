@@ -60,6 +60,10 @@ set(SOURCES_UI
     src/ui/ui.cpp
 )
 
+set(SOURCES_HEATMAP
+    src/heatmap/heatmap.cpp
+)
+
 set(SOURCES_IMGUI
     ${IMGUI_DIR}/imgui.cpp
     ${IMGUI_DIR}/imgui_draw.cpp
@@ -86,6 +90,7 @@ add_executable(tracker_app
     ${SOURCES_TELEMETRY}
     ${SOURCES_MAP}
     ${SOURCES_UI}
+    ${SOURCES_HEATMAP}
     ${SOURCES_IMGUI}
 )
 
@@ -99,10 +104,4 @@ target_link_libraries(tracker_app
     CURL::libcurl
 )
 
-# Флаги компиляции (опционально)
 target_compile_options(tracker_app PRIVATE -Wall -Wextra)
-
-message(STATUS "ZMQ: ${ZMQ_LIBRARIES}")
-message(STATUS "GLFW: ${GLFW_LIBRARIES}")
-message(STATUS "PostgreSQL: ${PostgreSQL_LIBRARIES}")
-message(STATUS "CURL: ${CURL_LIBRARIES}")
